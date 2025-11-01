@@ -1,0 +1,727 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Immigration Solicitors in Manchester | Spouse Visa UK</title>
+    <meta name="description" content="Expert immigration solicitors in Manchester specialising in spouse visa UK applications, work visas, appeals and all UK immigration matters. Free consultations available.">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Styles */
+        .top-bar {
+            background-color: #1a3a5f;
+            color: white;
+            padding: 10px 0;
+            font-size: 14px;
+        }
+        
+        .top-bar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .contact-info {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .header-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .btn {
+            padding: 8px 15px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-outline {
+            border: 1px solid white;
+            color: white;
+            background: transparent;
+        }
+        
+        .btn-primary {
+            background-color: #e63946;
+            color: white;
+            border: none;
+        }
+        
+        .btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+        
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1a3a5f;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #e63946;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 58, 95, 0.8), rgba(26, 58, 95, 0.9)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        /* Services Section */
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 36px;
+            color: #1a3a5f;
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            max-width: 700px;
+            margin: 0 auto;
+            color: #666;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .service-card h3 {
+            color: #1a3a5f;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        
+        .service-card ul {
+            list-style: none;
+            margin-top: 15px;
+        }
+        
+        .service-card ul li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .service-card ul li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #e63946;
+            font-weight: bold;
+        }
+        
+        /* About Section */
+        .about {
+            background-color: #f0f4f8;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .about-text h2 {
+            color: #1a3a5f;
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+        
+        .about-text p {
+            margin-bottom: 20px;
+        }
+        
+        .about-image {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Callback Form */
+        .callback-form {
+            background: white;
+            border-radius: 8px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        /* FAQ Section */
+        .faq-item {
+            background: white;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .faq-question {
+            padding: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #f8f9fa;
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 20px;
+            max-height: 500px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1a3a5f;
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 2px;
+            background-color: #e63946;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column a:hover {
+            color: white;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 14px;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .top-bar-content {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 5px;
+                text-align: center;
+            }
+            
+            nav ul {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero {
+                padding: 60px 0;
+            }
+            
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero p {
+                font-size: 16px;
+            }
+            
+            .section {
+                padding: 50px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    
+
+    <!-- Header -->
+    <header>
+       
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Immigration Solicitors in Manchester</h1>
+            <p>Expert legal advice for spouse visa UK applications, work visas, appeals and all UK immigration matters. Free consultations available 7 days a week.</p>
+            <div class="hero-buttons">
+                <a href="tel:01614644140" class="btn btn-primary">Call Now: 0161 464 4140</a>
+                <a href="https://deluxelawchambers.co.uk/free-immigration-advice-manchester/" class="btn btn-outline">Request Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Immigration Services</h2>
+                <p>Comprehensive legal support for all UK visa and immigration matters</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Family & Partner Visas</h3>
+                    <p>Expert assistance with <a href="https://deluxelawchambers.co.uk/spouse-visa-uk/">spouse visa UK</a> applications, marriage visas, and partner visas for settlement in the UK.</p>
+                    <ul>
+                        <li><a href="https://deluxelawchambers.co.uk/spouse-visa-uk/">Spouse Visa Applications</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/unmarried-partner-visa/">Partner Visas</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/dependant-visa-uk/">Dependent Children Visas</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/spouse-visa-extension-after-2-5-years/">Extension Applications</a></li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Work & Business Visas</h3>
+                    <p>Professional guidance for skilled worker visas, sponsor licence applications, and business immigration.</p>
+                    <ul>
+                        <li><a href="https://deluxelawchambers.co.uk/uk-skilled-worker-visa/">Skilled Worker Visa</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/apply-for-a-sponsor-licence/">Sponsor Licence Applications</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/global-talent-visa/">Global Talent Visa</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/health-and-care-worker-visa/">Health & Care Worker Visa</a></li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Settlement & Citizenship</h3>
+                    <p>Support with Indefinite Leave to Remain (ILR) applications and British citizenship processes.</p>
+                    <ul>
+                        <li><a href="https://deluxelawchambers.co.uk/indefinite-leave-to-remain/">ILR Applications</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/apply-for-british-citizenship/">British Citizenship</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/naturalisation-as-a-british-citizen/">Naturalisation</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/register-child-as-british-citizen-mn1/">Registration as British Citizen</a></li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Appeals & Refusals</h3>
+                    <p>Expert representation for challenging visa refusals through appeals, administrative reviews and judicial reviews.</p>
+                    <ul>
+                        <li><a href="https://deluxelawchambers.co.uk/administrative-review-application/">Administrative Review</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/uk-visa-refusal-appeals/">Immigration Appeals</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/immigration-judicial-review/">Judicial Review</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/pre-action-protocol-pap/">Pre-Action Protocol</a></li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Fast Track Services</h3>
+                    <p>Priority and super priority visa services for faster decisions on your UK visa applications.</p>
+                    <ul>
+                        <li><a href="https://deluxelawchambers.co.uk/super-priority-service-visa-uk/">Super Priority Visa Service</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/super-priority-indefinite-leave-to-remain/">Priority Visa Processing</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/fast-track-immigration-lawyers-london/">Expedited Applications</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/super-priority-service-visa-uk/">Same Day Services</a></li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Other Immigration Matters</h3>
+                    <p>Comprehensive support for all other UK immigration needs and complex cases.</p>
+                    <ul>
+                        <li><a href="https://deluxelawchambers.co.uk/study-visa-uk/">Student Visas</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/visitor-visa-requirements/">Visitor Visas</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/private-life-visa-applications/">Private Life Applications</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/deportation-removal/">Deportation & Bail</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2> Immigration Solicitors in Manchester</h2>
+                    <p>Welcome to Deluxe Law Chambers, your trusted <a href="https://deluxelawchambers.co.uk/best-immigration-lawyers-manchester/">immigration solicitors in Manchester</a>. Our office is located at 47 School Lane, SK4 5DE, where our friendly team provides clear and reliable UK immigration advice for individuals, families, and businesses.</p>
+                    <p>With offices in Manchester and London, we offer flexible consultations via video, phone, or in person. The high quality of UK visa and immigration legal services provided by our best team of immigration lawyers is self-evident from the 5-star Google Reviews rating by 99% of our clients.</p>
+                    <p>Our Manchester-based immigration solicitors provide fast, affordable, and reliable immigration advice and services. Whether you need help with family visas, work visas, visitor visas, appeals, bail applications, or deportation and judicial review cases, our team is here to guide you every step of the way.</p>
+                    <p>Our immigration solicitors in Manchester are available 7 days a week, 365 days a year, providing immigration advice in Manchester.</p>
+                    <a href="https://deluxelawchambers.co.uk/free-immigration-advice-manchester/" class="btn btn-primary">Get Free Immigration Advice</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Deluxe Law Chambers Manchester Office">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Callback Form -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Request A Call Back From Our Immigration Solicitors</h2>
+                <p>Get free immigration advice from our expert team</p>
+            </div>
+            <div class="callback-form">
+                <form action="https://deluxelawchambers.co.uk/enquiry-form/" method="POST">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="situation">Please explain your situation to our immigration experts...</label>
+                        <textarea id="situation" name="situation" class="form-control" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Request Call Back</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Common questions about UK visas and immigration</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How much does it cost to hire an immigration solicitor in Manchester?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The cost of hiring an immigration solicitor varies depending on the complexity of your case, the type of visa or application involved, and the level of legal support you require. As each immigration matter is unique—with different routes, procedures, and processing times—there are no standard or fixed fees.</p>
+                        <p>However, during your initial consultation, your dedicated immigration solicitor will provide a clear breakdown of the likely costs, timescales, and steps involved in your application. This transparency allows you to make informed decisions from the outset.</p>
+                        <p><a href="https://deluxelawchambers.co.uk/fixed-fee-immigration-lawyers/">Learn more about our fixed fee services</a></p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you offer free immigration advice?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer one-time free immigration advice and consultation online to address your specific UK visa and immigration enquiries. You can either call our free immigration advice helpline, 01614644140, to simply ask a question to our specialist immigration solicitors in Manchester for fast and friendly free immigration advice and consultation, or you can schedule an appointment online for comprehensive immigration advice.</p>
+                        <p><a href="https://deluxelawchambers.co.uk/free-immigration-advice-manchester/">Get free immigration advice today</a></p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is a spouse visa and how long does it last?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Also known as a UK Marriage Visa or Spouse Visa, this settlement visa is intended for the partner—such as a husband, wife, or civil partner—of a British citizen or someone who holds settled status in the UK.</p>
+                        <p>The initial Spouse Visa is typically granted for 2.5 years (30 months). It can then be extended for a further 2.5 years, allowing you to meet the five-year residency requirement for Indefinite Leave to Remain (ILR). If your goal is to secure permanent residence in the UK for your spouse, the Spouse Visa is the essential first step on the path to settlement.</p>
+                        <p><a href="https://deluxelawchambers.co.uk/spouse-visa-uk/">Learn more about spouse visa requirements</a></p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What can I do if my UK visa application is refused?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>If your UK visa application has been refused, our experienced immigration solicitors in Manchester can help you challenge the decision effectively. We understand how stressful a refusal can be, and our team has a proven track record in handling immigration appeals, administrative reviews, and judicial review claims.</p>
+                        <p>You can challenge UK visa and immigration refusal decisions through various legal avenues, including Administrative Review, Immigration Appeals, Reconsideration of Naturalisation Refusal, Pre-Action Protocol (PAP) against Home Office UKVI, and Judicial Review (JR) against the Home Office UKVI.</p>
+                        <p><a href="https://deluxelawchambers.co.uk/how-to-challenge-uk-visa-refusal/">Learn how to challenge a visa refusal</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <p><strong><a href="https://deluxelawchambers.co.uk/manchester-office/">Manchester Office:</a></strong><br>
+                    47 School Lane, Stockport,<br>
+                    Manchester, SK4 5DE<br>
+                    Phone: <a href="tel:01614644140">0161 464 4140</a></p>
+                    
+                    <p><strong><a href="https://deluxelawchambers.co.uk/london-office/">London Office:</a></strong><br>
+                    Phone: <a href="tel:02039300554">0203 930 0554</a></p>
+                    
+                    <p>Email: <a href="mailto:info@deluxelawchambers.co.uk">info@deluxelawchambers.co.uk</a></p>
+                </div>
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="https://deluxelawchambers.co.uk/uk-family-visas/">Family Visas</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/uk-work-visas/">Work Visas</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/indefinite-leave-to-remain/">ILR Applications</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/apply-for-british-citizenship/">British Citizenship</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/administrative-review-application/">Administrative Review</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/how-to-challenge-uk-visa-refusal/">Challenge Refusals</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Business Hours</h3>
+                    <p>Mon - Fri: 9:00am – 6:00pm</p>
+                    <p>Sat & Sun: 10:00am – 6:00pm</p>
+                    <p>Open 7 Days a Week</p>
+                    <p><a href="https://deluxelawchambers.co.uk/book-an-appointment/">Book An Appointment</a></p>
+                </div>
+                <div class="footer-column">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li><a href="https://www.gov.uk/government/organisations/uk-visas-and-immigration">Home Office</a></li>
+                        <li><a href="https://www.gov.uk/browse/visas-immigration">UK Visas & Immigration</a></li>
+                        <li><a href="https://www.gov.uk/prove-right-to-work">Check Right To Work</a></li>
+                        <li><a href="https://www.gov.uk/english-language">English Test For UK Visas</a></li>
+                        <li><a href="https://www.gov.uk/guidance/immigration-rules">UK Immigration Rules</a></li>
+                        <li><a href="https://deluxelawchambers.co.uk/book-an-appointment/">Book An Appointment</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+               </p>
+                <p>© 2025 Deluxe Law Chambers, All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            const navMenu = document.querySelector('nav ul');
+            navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
+        });
+        
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentNode;
+                item.classList.toggle('active');
+                
+                // Change the icon
+                const icon = question.querySelector('span:last-child');
+                icon.textContent = item.classList.contains('active') ? '−' : '+';
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
